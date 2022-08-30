@@ -37,6 +37,7 @@ administratori:
 4. kreiranje, izmena, brisanje korisnika
 5. pregled porudžbina
 6. pregled use case logova
+7. izmena dozvoljenih use case-ova na nivou korisnika
 
 
 
