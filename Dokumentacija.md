@@ -12,7 +12,7 @@ funkcionalnosti:
 7. granulacija privilegija na osnovu svakog korisnika pojedinačno
 8. zapis slučajeva korišćenja u bazu
 9. slanje mejla pri registraciji korisnika
-10. kreiranje, izmena, brisanje proizvoda
+10. kreiranje, izmena, brisanje proizvoda sa slikama
 11. kreiranje, izmena, brisanje kategorija
 12. kreiranje, izmena, brisanje materijala
 13. kreiranje, izmena, brisanje korisnika
